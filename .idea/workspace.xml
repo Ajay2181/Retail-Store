@@ -1,83 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
   <component name="ChangeListManager">
     <list default="true" id="16d92ace-9dfb-4ce5-a429-76569721929e" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/Admin WEB/.idea/Admin WEB.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Admin WEB/.idea/inspectionProfiles/Project_Default.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Admin WEB/.idea/modules.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Admin WEB/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Admin WEB/admin/.gitignore" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Admin WEB/admin/.idea/.gitignore" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Admin WEB/admin/.idea/admin.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Admin WEB/admin/.idea/inspectionProfiles/Project_Default.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Admin WEB/admin/.idea/modules.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Admin WEB/admin/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Admin WEB/admin/README.md" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Admin WEB/admin/components.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Admin WEB/admin/database.types.ts" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Admin WEB/admin/eslint.config.mjs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Admin WEB/admin/next.config.ts" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Admin WEB/admin/package.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Admin WEB/admin/postcss.config.mjs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Admin WEB/admin/public/file.svg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Admin WEB/admin/public/globe.svg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Admin WEB/admin/public/next.svg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Admin WEB/admin/public/vercel.svg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Admin WEB/admin/public/window.svg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Admin WEB/admin/src/actions/auth.ts" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Admin WEB/admin/src/actions/categories.ts" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Admin WEB/admin/src/actions/notifications.ts" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Admin WEB/admin/src/actions/orders.ts" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Admin WEB/admin/src/actions/products.ts" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Admin WEB/admin/src/app/admin/categories/categories.types.ts" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Admin WEB/admin/src/app/admin/categories/category-form.tsx" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Admin WEB/admin/src/app/admin/categories/create-category.schema.ts" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Admin WEB/admin/src/app/admin/categories/page-component.tsx" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Admin WEB/admin/src/app/admin/categories/page.tsx" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Admin WEB/admin/src/app/admin/dashboard/page-component.tsx" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Admin WEB/admin/src/app/admin/dashboard/page.tsx" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Admin WEB/admin/src/app/admin/layout.tsx" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Admin WEB/admin/src/app/admin/orders/page-component.tsx" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Admin WEB/admin/src/app/admin/orders/page.tsx" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Admin WEB/admin/src/app/admin/orders/types.ts" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Admin WEB/admin/src/app/admin/page.ts" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Admin WEB/admin/src/app/admin/products/page-component.tsx" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Admin WEB/admin/src/app/admin/products/page.tsx" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Admin WEB/admin/src/app/admin/products/product-form.tsx" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Admin WEB/admin/src/app/admin/products/product-table-row.tsx" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Admin WEB/admin/src/app/admin/products/products.types.ts" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Admin WEB/admin/src/app/admin/products/schema.ts" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Admin WEB/admin/src/app/auth/layout.tsx" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Admin WEB/admin/src/app/auth/page.tsx" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Admin WEB/admin/src/app/favicon.ico" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Admin WEB/admin/src/app/layout.tsx" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Admin WEB/admin/src/app/page.tsx" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Admin WEB/admin/src/components/category.tsx" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Admin WEB/admin/src/components/footer.tsx" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Admin WEB/admin/src/components/header.tsx" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Admin WEB/admin/src/components/render-mounted.tsx" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Admin WEB/admin/src/components/ui/button.tsx" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Admin WEB/admin/src/components/ui/card.tsx" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Admin WEB/admin/src/components/ui/dialog.tsx" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Admin WEB/admin/src/components/ui/dropdown-menu.tsx" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Admin WEB/admin/src/components/ui/form.tsx" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Admin WEB/admin/src/components/ui/input.tsx" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Admin WEB/admin/src/components/ui/label.tsx" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Admin WEB/admin/src/components/ui/scroll-area.tsx" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Admin WEB/admin/src/components/ui/select.tsx" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Admin WEB/admin/src/components/ui/sheet.tsx" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Admin WEB/admin/src/components/ui/sonner.tsx" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Admin WEB/admin/src/components/ui/table.tsx" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Admin WEB/admin/src/constant/contants.ts" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Admin WEB/admin/src/lib/utils.ts" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Admin WEB/admin/src/middleware.ts" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Admin WEB/admin/src/providers/theme-provider.tsx" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Admin WEB/admin/src/styles/global.css" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Admin WEB/admin/src/supabase/client.ts" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Admin WEB/admin/src/supabase/middleware.ts" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Admin WEB/admin/src/supabase/server.ts" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Admin WEB/admin/src/supabase/types.ts" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Admin WEB/admin/tsconfig.json" afterDir="false" />
       <change afterPath="$PROJECT_DIR$/rn_shop/.env" afterDir="false" />
       <change afterPath="$PROJECT_DIR$/rn_shop/.gitignore" afterDir="false" />
       <change afterPath="$PROJECT_DIR$/rn_shop/.idea/.gitignore" afterDir="false" />
@@ -149,6 +76,7 @@
       <change afterPath="$PROJECT_DIR$/rn_shop/src/utils/utils.ts" afterDir="false" />
       <change afterPath="$PROJECT_DIR$/rn_shop/supabase/functions/supabase.ts" afterDir="false" />
       <change afterPath="$PROJECT_DIR$/rn_shop/tsconfig.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -190,6 +118,7 @@
     "node.js.selected.package.eslint": "(autodetect)",
     "node.js.selected.package.tslint": "(autodetect)",
     "nodejs_package_manager_path": "npm",
+    "settings.editor.selected.configurable": "project.propVCSSupport.DirectoryMappings",
     "vue.rearranger.settings.migration": "true"
   }
 }]]></component>
@@ -217,7 +146,7 @@
       <option name="presentableId" value="Default" />
       <updated>1762716606864</updated>
       <workItem from="1762716608677" duration="283000" />
-      <workItem from="1763276221848" duration="350000" />
+      <workItem from="1763276221848" duration="984000" />
     </task>
     <servers />
   </component>
